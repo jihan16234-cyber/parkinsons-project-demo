@@ -1,0 +1,37 @@
+dataset,features,model,accuracy_mean,accuracy_std,f1_mean,f1_std,roc_auc_mean,roc_auc_std
+spiral,HOG only,SVM (RBF),0.834,0.033,0.824,0.026,0.877,0.015
+spiral,HOG only,Logistic Regression,0.785,0.027,0.751,0.038,0.856,0.026
+spiral,HOG only,Random Forest,0.806,0.029,0.79,0.041,0.849,0.024
+spiral,HOG only,Gradient Boosting,0.805,0.029,0.789,0.029,0.843,0.02
+spiral,Stats only,SVM (RBF),0.674,0.04,0.627,0.024,0.719,0.041
+spiral,Stats only,Logistic Regression,0.582,0.01,0.548,0.018,0.702,0.05
+spiral,Stats only,Random Forest,0.618,0.024,0.579,0.012,0.715,0.037
+spiral,Stats only,Gradient Boosting,0.648,0.02,0.614,0.01,0.718,0.047
+spiral,HOG + stats,SVM (RBF),0.83,0.034,0.819,0.03,0.878,0.014
+spiral,HOG + stats,Logistic Regression,0.776,0.026,0.736,0.049,0.858,0.026
+spiral,HOG + stats,Random Forest,0.782,0.047,0.766,0.041,0.844,0.023
+spiral,HOG + stats,Gradient Boosting,0.773,0.04,0.754,0.039,0.848,0.046
+wave,HOG only,SVM (RBF),0.661,0.033,0.695,0.029,0.761,0.041
+wave,HOG only,Logistic Regression,0.657,0.048,0.674,0.04,0.732,0.052
+wave,HOG only,Random Forest,0.66,0.024,0.684,0.021,0.722,0.053
+wave,HOG only,Gradient Boosting,0.622,0.03,0.646,0.03,0.688,0.031
+wave,Stats only,SVM (RBF),0.714,0.034,0.714,0.038,0.814,0.023
+wave,Stats only,Logistic Regression,0.689,0.017,0.685,0.034,0.787,0.027
+wave,Stats only,Random Forest,0.71,0.046,0.683,0.054,0.808,0.053
+wave,Stats only,Gradient Boosting,0.685,0.079,0.657,0.091,0.815,0.06
+wave,HOG + stats,SVM (RBF),0.665,0.036,0.697,0.03,0.761,0.042
+wave,HOG + stats,Logistic Regression,0.657,0.048,0.674,0.04,0.734,0.05
+wave,HOG + stats,Random Forest,0.679,0.028,0.702,0.028,0.748,0.045
+wave,HOG + stats,Gradient Boosting,0.631,0.04,0.655,0.037,0.702,0.069
+combined,HOG only,SVM (RBF),0.705,0.009,0.727,0.012,0.836,0.035
+combined,HOG only,Logistic Regression,0.773,0.027,0.765,0.033,0.839,0.038
+combined,HOG only,Random Forest,0.711,0.028,0.723,0.033,0.825,0.039
+combined,HOG only,Gradient Boosting,0.743,0.027,0.747,0.034,0.831,0.039
+combined,Stats only,SVM (RBF),0.739,0.018,0.721,0.021,0.823,0.016
+combined,Stats only,Logistic Regression,0.709,0.028,0.692,0.041,0.777,0.018
+combined,Stats only,Random Forest,0.739,0.031,0.716,0.034,0.8,0.03
+combined,Stats only,Gradient Boosting,0.722,0.028,0.677,0.056,0.761,0.041
+combined,HOG + stats,SVM (RBF),0.708,0.006,0.729,0.009,0.84,0.035
+combined,HOG + stats,Logistic Regression,0.776,0.025,0.768,0.03,0.845,0.037
+combined,HOG + stats,Random Forest,0.725,0.026,0.732,0.036,0.818,0.047
+combined,HOG + stats,Gradient Boosting,0.705,0.036,0.709,0.034,0.813,0.02

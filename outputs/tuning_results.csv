@@ -1,0 +1,13 @@
+dataset,model,default_acc,tuned_acc,tuned_f1,tuned_auc,most_common_best_params
+spiral,SVM (RBF),0.875,0.862,0.851,0.898,"{'svc__C': 10, 'svc__gamma': 'scale'}"
+spiral,Logistic Regression,0.813,0.813,0.796,0.887,{'logisticregression__C': 0.1}
+spiral,Random Forest,0.839,0.841,0.82,0.862,"{'max_depth': None, 'min_samples_leaf': 2, 'n_estimators': 200}"
+spiral,Gradient Boosting,0.826,0.796,0.779,0.896,"{'learning_rate': 0.1, 'max_depth': 2, 'n_estimators': 200}"
+wave,SVM (RBF),0.614,0.625,0.661,0.726,"{'svc__C': 10, 'svc__gamma': 'scale'}"
+wave,Logistic Regression,0.59,0.59,0.617,0.672,{'logisticregression__C': 0.01}
+wave,Random Forest,0.639,0.639,0.664,0.712,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 200}"
+wave,Gradient Boosting,0.577,0.611,0.641,0.641,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 200}"
+combined,SVM (RBF),0.704,0.709,0.724,0.799,"{'svc__C': 1, 'svc__gamma': 'scale'}"
+combined,Logistic Regression,0.761,0.761,0.753,0.804,{'logisticregression__C': 10}
+combined,Random Forest,0.747,0.744,0.746,0.829,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 200}"
+combined,Gradient Boosting,0.75,0.742,0.745,0.841,"{'learning_rate': 0.1, 'max_depth': 2, 'n_estimators': 200}"
