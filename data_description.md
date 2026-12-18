@@ -1,8 +1,6 @@
-# Dataset Description (Update 1)
+# Dataset Description
 
 **Added by:** Afid Mostakim Ony
-
-> **Status:** The dataset is not yet in the repository. This file describes the data the project **plans** to use. The images, the exact source and the final counts will be added with the training step in Update 2.
 
 ## What the data is
 Hand-drawn images of two drawing types, used to tell people with Parkinson's disease apart from healthy people (tremor and shaky strokes show up in the drawing):
@@ -17,6 +15,8 @@ Each image belongs to one of two classes:
 - `parkinson`
 
 ## Folder layout
+The images are stored in `data.zip` in the repository. `ensure_data` in `common.py` unzips it into a `data/` folder when that folder is missing (`.gitignore` excludes the extracted `data/` folder).
+
 ```
 data/
   spiral/
@@ -31,9 +31,7 @@ data/
     testing/ ...
 ```
 
-The first 3 characters of each file name are the subject (person) ID, for example `V01`. This is used later so that drawings from the same person never appear in both training and testing.
-
-## Planned dataset size
+## Dataset size (checked against `data.zip`)
 | Type | Split | Healthy images | Parkinson images |
 |------|-------|----------------|------------------|
 | Spiral | training | 36 | 36 |
@@ -41,11 +39,22 @@ The first 3 characters of each file name are the subject (person) ID, for exampl
 | Wave | training | 36 | 36 |
 | Wave | testing | 15 | 15 |
 
-**Total:** 204 images (102 spiral + 102 wave), balanced between `healthy` and `parkinson` in every split. These are the planned counts from the project plan and will be re-checked against the real files in Update 2.
+**Total:** 204 images (102 spiral + 102 wave), balanced between `healthy` and `parkinson` in every split.
 
-**Source of the dataset:** To be confirmed and added in Update 2 (dataset name and link).
+**Source of the dataset:** Parkinson's hand-drawn spiral and wave dataset (Kaggle) - <paste dataset name and link here>
+
+## Subjects (people) and data leakage
+The first 3 characters of each file name are the subject (person) ID, for example `V01`. One person contributes several drawings.
+
+The provided `training` and `testing` folders are **not** separated by person:
+
+| Type | Subjects in training | Subjects in testing | Subjects in both |
+|------|----------------------|---------------------|------------------|
+| Spiral | 16 | 14 | 14 |
+| Wave | 16 | 13 | 13 |
+
+Because the same person can appear on both sides, the plain test accuracy can be too optimistic (the model may partly recognize the person instead of the disease pattern). To avoid this, `train.py` also reports **subject-wise accuracy** using `GroupKFold`, which keeps all drawings of one person in the same fold. This subject-wise score is the more realistic result and is used as the main measure of performance.
 
 ## Notes
-- The dataset is small (204 images), so results will also be checked on people the model has never seen.
-- The images are not stored in this Update 1 repository. They will be added as `data.zip` with the training step (Update 2); `.gitignore` excludes the extracted `data/` folder because the code rebuilds it from the zip (`ensure_data` in `common.py`).
+- The dataset is small (204 images), so models can overfit; results are checked on people the model has not seen.
 - This is an educational demo, not a medical diagnosis tool.
