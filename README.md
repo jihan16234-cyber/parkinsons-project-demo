@@ -9,7 +9,7 @@ A machine learning project that looks at a hand-drawn **spiral** or **wave** ima
 | # | Name | Student ID |
 |---|------|------------|
 | 1 | Nazmul Hasan Jihan | 2212422642 |
-| 2 | Md Sayeem | 2131870042 |
+| 2 | Khondker Azam E Sadat Md Sayeem | 2131870042 |
 | 3 | Afid Mostakim Ony | 2222069042 |
 | 4 | Nafiur Rahman | 2232617642 |
 
