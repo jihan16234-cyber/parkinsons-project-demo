@@ -37,7 +37,7 @@ Model training (`train.py`) and the web app (`app.py`) come in the next updates.
 | Nazmul Hasan Jihan | `README.md`, `.gitignore`, `requirements.txt` | Project overview, repo setup, package list |
 | Afid Mostakim Ony | `common.py` | Image preprocessing and feature extraction code |
 | _Member 3 name_ | `data_description.md` | Description of the spiral / wave dataset |
-| _Member 4 name_ | `project_plan.md` | Plan for Updates 1, 2, 3 and the final report |
+| _Khondker Azam E Sadat Md Sayeem_ | `project_plan.md` | Plan for Updates 1, 2, 3 and the final report |
 
 ### Project files in this update
 | File | Purpose |
